@@ -1,0 +1,101 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background-image:url("images/Background1.png");
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+background-attachment:fixed;
+}
+
+
+/* LOADER SCREEN */
+
+.loader-wrapper{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100vh;
+
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+
+/* CENTER CONTENT */
+
+.loader-content{
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+
+/* LOGO */
+
+.loader-logo{
+width:300px;
+max-width:90%;
+
+animation:logoFloat 2s ease-in-out infinite;
+}
+
+
+/* BADGE UNDER LOGO */
+
+.loader-badge{
+width:60px;
+margin-top:80px;
+
+/* animation:badgeFade 2s ease-in-out infinite; */
+}
+
+
+/* LOGO FLOAT ANIMATION */
+
+@keyframes logoFloat{
+
+0%{
+transform:translateY(0);
+}
+
+50%{
+transform:translateY(-15px);
+}
+
+100%{
+transform:translateY(0);
+}
+
+}
+
+
+/* BADGE FADE ANIMATION */
+
+@keyframes badgeFade{
+
+0%{
+opacity:0;
+transform:translateY(10px);
+}
+
+50%{
+opacity:1;
+transform:translateY(0);
+}
+
+100%{
+opacity:0;
+transform:translateY(10px);
+}
+
+}
